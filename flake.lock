@@ -454,6 +454,22 @@
         "type": "github"
       }
     },
+    "cribl-app-plugins": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796679069,
+        "narHash": "sha256-f2thYZw8DlulJd3oQU8Qpr05fiu18TRJX9uPrdrw5po=",
+        "owner": "Cribl-Community",
+        "repo": "claude-cribl-app-plugins",
+        "rev": "fc3516e353f92aae93b34f456d11e2a83bd8eb2e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Cribl-Community",
+        "repo": "claude-cribl-app-plugins",
+        "type": "github"
+      }
+    },
     "dashmotion": {
       "flake": false,
       "locked": {
@@ -542,11 +558,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1796661237,
-        "narHash": "sha256-N3gBjCO18C2wHVQf3o5f2BvTUSAQlTXY5r9eUGPi+QE=",
+        "lastModified": 1797157079,
+        "narHash": "sha256-jkoNk3DiPKxc+1/IfpGh0fiE1t++blIP1BNNlaUhSs8=",
         "owner": "JacobPEvans",
         "repo": ".github",
-        "rev": "5d620fabbcda6cc011d1db08d53fcc48495fce15",
+        "rev": "2911fe8c8fe68d092bc295d0eb74ad99f54081c5",
         "type": "github"
       },
       "original": {
@@ -743,11 +759,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1790898470,
-        "narHash": "sha256-zTwuwezD0w3hpga6a6P8emidzAZFyWqlNeRBlpWOOl8=",
+        "lastModified": 1796169493,
+        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
         "owner": "hercules-ci",
         "repo": "flake-parts",
-        "rev": "024633cd702b10285db5cb19b40ad48d2399ba60",
+        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
         "type": "github"
       },
       "original": {
@@ -1286,11 +1302,11 @@
     "jacobpevans-cc-plugins": {
       "flake": false,
       "locked": {
-        "lastModified": 1796553204,
-        "narHash": "sha256-xUPrBaLyMgkiVmoapTWfAmUQfTdDvEyzDtHJsVkQq/A=",
+        "lastModified": 1796856083,
+        "narHash": "sha256-fcp8XFeNUa/+U1QVoDn9YfXImmcKv0649IAGw61yYHs=",
         "owner": "JacobPEvans-ai",
         "repo": "claude-code-plugins",
-        "rev": "850415f60d4ccb63ee9bc1199eb2c0f48a2aaef1",
+        "rev": "f14d7d77e4dc32e3759be9dbffd4185a07afbb43",
         "type": "github"
       },
       "original": {
@@ -1511,11 +1527,11 @@
     "nix-agent-sandbox-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1795523890,
-        "narHash": "sha256-wfEEdGyRRW4fgrz3wrALwOvt7+RuYHdvTnRa7cDnA2g=",
+        "lastModified": 1797279262,
+        "narHash": "sha256-0BfidnzUwXFPstaa7ViJajIiO5PKowfmqZJjm22lmK4=",
         "owner": "dryvist",
         "repo": "nix-agent-sandbox",
-        "rev": "4340844d975f1b31358d0995eaef8117b2f3eff7",
+        "rev": "8012bf15dc4497be356e9a021946abb58d579b0b",
         "type": "github"
       },
       "original": {
@@ -1564,6 +1580,7 @@
         "claude-channel-slack": "claude-channel-slack",
         "claude-code-plugins": "claude-code-plugins_2",
         "context-engineering-kit": "context-engineering-kit",
+        "cribl-app-plugins": "cribl-app-plugins",
         "dashmotion": "dashmotion",
         "daymade-claude-code-skills": "daymade-claude-code-skills",
         "drawio-skill": "drawio-skill",
@@ -1613,11 +1630,11 @@
         "trailofbits-skills": "trailofbits-skills"
       },
       "locked": {
-        "lastModified": 1796660949,
-        "narHash": "sha256-9mGXesyS/a+cbQ0JLlQMjXK82fK5w2yQ+4MTWle6dX4=",
+        "lastModified": 1797511698,
+        "narHash": "sha256-iR067KYEqb89piPug23b74SoClgSCLd0NooniyEW8K0=",
         "owner": "dryvist",
         "repo": "nix-ai",
-        "rev": "8ae16cc003002d041dfd17819f1209629473d093",
+        "rev": "fcce4dcecbe41761f5f3766f671cf204e0dc58f7",
         "type": "github"
       },
       "original": {
@@ -1954,11 +1971,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1791956154,
-        "narHash": "sha256-jBYGPi4udQ9uo4KQp9m2J0546nJVQitG15gvZSaVVAs=",
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "55bfb4d7437bd4e09ab7cba58a43bd68eb310044",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "github"
       },
       "original": {
@@ -2112,11 +2129,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792056300,
-        "narHash": "sha256-YU1LjDe1o2Ymg5zEiCHbmMXLkDCtxHQRiVqZ3nC5GGk=",
+        "lastModified": 1796436265,
+        "narHash": "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc=",
         "owner": "Mic92",
         "repo": "sops-nix",
-        "rev": "44931708c62937c2b1bf7953902989fa5bb9ee1b",
+        "rev": "c60841d57ffe90c58b845298e873b63cca15afdd",
         "type": "github"
       },
       "original": {
@@ -2209,13 +2226,13 @@
       "locked": {
         "lastModified": 1794350135,
         "narHash": "sha256-nl/KyE1nMaohaNROfy4477iR/fO2xDnLC0QVv27iw8I=",
-        "owner": "dryvist",
+        "owner": "JacobPEvans-ai",
         "repo": "token-meter",
         "rev": "1d5cacd69d88d852bfb2b2f40938ca3c41cb0295",
         "type": "github"
       },
       "original": {
-        "owner": "dryvist",
+        "owner": "JacobPEvans-ai",
         "ref": "v1",
         "repo": "token-meter",
         "type": "github"
